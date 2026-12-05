@@ -1,14 +1,14 @@
 {
- "articanz_adc": 145,
- "articanz_adc_with_nct": 143,
- "matched": 121,
- "recall_pct": 84.6,
- "recall_in_scope_pct": 89.6,
- "policy_excluded": 8,
- "classifier_missed": 14,
+ "articanz_adc": 148,
+ "articanz_adc_with_nct": 146,
+ "matched": 123,
+ "recall_pct": 84.2,
+ "recall_in_scope_pct": 90.4,
+ "policy_excluded": 10,
+ "classifier_missed": 13,
  "policy_reasons": {
   "status:UNKNOWN": 4,
-  "not_yet_recruiting": 4
+  "not_yet_recruiting": 6
  },
  "missing": [
   {
@@ -124,20 +124,6 @@
    ]
   },
   {
-   "nct_id": "NCT06892548",
-   "reason": "prior_adc_context_only",
-   "drugs": [
-    "Elfetabart Drozuntecan",
-    "Pumitamig"
-   ],
-   "targets": [
-    "B7H3"
-   ],
-   "cancer_types": [
-    "Lung cancer"
-   ]
-  },
-  {
    "nct_id": "NCT06953089",
    "reason": "prior_adc_context_only",
    "drugs": [
@@ -219,10 +205,6 @@
  "candidate_drugs": [
   {
    "name": "Elfetabart Drozuntecan",
-   "n": 3
-  },
-  {
-   "name": "Pumitamig",
    "n": 2
   },
   {
@@ -255,6 +237,10 @@
   },
   {
    "name": "ALK-202",
+   "n": 1
+  },
+  {
+   "name": "Pumitamig",
    "n": 1
   },
   {
