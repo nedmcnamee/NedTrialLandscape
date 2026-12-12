@@ -1,14 +1,14 @@
 {
- "articanz_adc": 148,
- "articanz_adc_with_nct": 146,
+ "articanz_adc": 147,
+ "articanz_adc_with_nct": 145,
  "matched": 123,
- "recall_pct": 84.2,
+ "recall_pct": 84.8,
  "recall_in_scope_pct": 90.4,
- "policy_excluded": 10,
+ "policy_excluded": 9,
  "classifier_missed": 13,
  "policy_reasons": {
   "status:UNKNOWN": 4,
-  "not_yet_recruiting": 6
+  "not_yet_recruiting": 5
  },
  "missing": [
   {
