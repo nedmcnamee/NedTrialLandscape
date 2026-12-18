@@ -159,7 +159,7 @@
   },
   {
    "nct_id": "NCT07277270",
-   "reason": "adc_not_in_arm",
+   "reason": "no_adc_vocabulary",
    "drugs": [
     "Risvutatug Rezetecan"
    ],
